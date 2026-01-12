@@ -1,0 +1,98 @@
+[
+  {
+    "name": "empty_graph",
+    "variant": "1based",
+    "file": "empty_graph_1based.in",
+    "expected_opt_size": 0
+  },
+  {
+    "name": "single_edge_1based",
+    "variant": "1based",
+    "file": "single_edge_1based_1based.in",
+    "expected_opt_size": 1
+  },
+  {
+    "name": "single_edge_0based",
+    "variant": "0based",
+    "file": "single_edge_0based_0based.in",
+    "expected_opt_size": 1
+  },
+  {
+    "name": "path3",
+    "variant": "1based",
+    "file": "path3_1based.in",
+    "expected_opt_size": 1,
+    "expected_opt_contains_any_1based": [
+      2
+    ]
+  },
+  {
+    "name": "triangle_K3",
+    "variant": "1based",
+    "file": "triangle_K3_1based.in",
+    "expected_opt_size": 2
+  },
+  {
+    "name": "square_cycle_C4",
+    "variant": "1based",
+    "file": "square_cycle_C4_1based.in",
+    "expected_opt_size": 2
+  },
+  {
+    "name": "complete_K4",
+    "variant": "1based",
+    "file": "complete_K4_1based.in",
+    "expected_opt_size": 3
+  },
+  {
+    "name": "star5",
+    "variant": "1based",
+    "file": "star5_1based.in",
+    "expected_opt_size": 1
+  },
+  {
+    "name": "disconnected_two_edges",
+    "variant": "1based",
+    "file": "disconnected_two_edges_1based.in",
+    "expected_opt_size": 2
+  },
+  {
+    "name": "isolated_vertices",
+    "variant": "1based",
+    "file": "isolated_vertices_1based.in",
+    "expected_opt_size": 1
+  },
+  {
+    "name": "multi_edges",
+    "variant": "1based",
+    "file": "multi_edges_1based.in",
+    "expected_opt_size": 1
+  },
+  {
+    "name": "self_loop_forces_vertex",
+    "variant": "1based",
+    "file": "self_loop_forces_vertex_1based.in",
+    "expected_opt_size": 1,
+    "expected_opt_contains_any_1based": [
+      2
+    ]
+  },
+  {
+    "name": "bipartite_K3_3",
+    "variant": "1based",
+    "file": "bipartite_K3_3_1based.in",
+    "expected_opt_size": 3
+  },
+  {
+    "name": "line6",
+    "variant": "1based",
+    "file": "line6_1based.in",
+    "expected_opt_size": 3
+  },
+  {
+    "name": "two_components_mixed",
+    "variant": "1based",
+    "file": "two_components_mixed_1based.in",
+    "expected_opt_size": 3
+  }
+]
